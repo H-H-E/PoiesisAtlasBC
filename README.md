@@ -40,4 +40,6 @@ The 216 options include alternate approaches to the same skill and some advanced
 
 To preview the export, run `python3 -m http.server 8080 --directory apps/web/out`. Serve the entire output at the root, preserving nested lesson index.html files and query strings.
 
-See [integration notes and attribution](docs/integrations.md), [architecture](docs/architecture.md) and [contributor instructions](AGENTS.md).
+## Continuing development
+
+Start with [AGENTS.md](AGENTS.md) for source locations, compatibility rules and verification commands. The [agent work queue](docs/agent-tasks.md) lists proposed tasks, acceptance tests and a handoff template. See [integration notes and attribution](docs/integrations.md) and [architecture](docs/architecture.md) for background.
