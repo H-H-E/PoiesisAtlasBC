@@ -1,0 +1,6 @@
+{
+  "name": "@atlas/practice",
+  "private": true,
+  "type": "module",
+  "exports": "./index.ts"
+}

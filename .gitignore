@@ -1,0 +1,12 @@
+node_modules/
+.next/
+out/
+.turbo/
+__pycache__/
+.venv/
+.env*
+.vercel/
+*.tsbuildinfo
+apps/web/generated.json
+apps/web/next-env.d.ts
+.DS_Store

@@ -1,0 +1,168 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  background: #f7f7f1;
+  color: #182b3a;
+  font: 16px/1.55 system-ui;
+}
+main {
+  width: min(1150px, 92%);
+  margin: auto;
+}
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 0;
+  border-bottom: 1px solid #d2d8d6;
+  color: #214aa7;
+  font-size: 21px;
+}
+header span,
+footer {
+  font-size: 14px;
+  color: #485967;
+}
+small {
+  font: bold 12px monospace;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #2854af;
+}
+.intro,
+footer {
+  padding: 32px 0;
+}
+h1,
+h2,
+.model {
+  font: normal 34px/1.14 Georgia;
+  margin: 10px 0;
+}
+h1 {
+  font-size: clamp(48px, 7vw, 80px);
+  margin-bottom: 24px;
+}
+nav,
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+button {
+  background: white;
+  color: #20344a;
+  border: 1px solid #ccd4da;
+  border-radius: 8px;
+  font: 600 14px system-ui;
+  padding: 11px 15px;
+  cursor: pointer;
+}
+button[aria-pressed="true"],
+.controls button:last-child {
+  background: #214aa7;
+  color: white;
+}
+button:hover {
+  border-color: #214aa7;
+}
+.grid {
+  display: grid;
+  grid-template-columns: 4fr 5fr;
+  gap: 20px;
+}
+article,
+.sheet {
+  background: white;
+  padding: clamp(18px, 3vw, 36px);
+  border-radius: 18px;
+  border: 1px solid #dce0dd;
+}
+article {
+  background: #edf2fc;
+}
+h3 {
+  font-size: 17px;
+  margin-bottom: 0;
+}
+p {
+  margin: 8px 0 20px;
+}
+.model {
+  color: #214aa7;
+  padding: 16px 0;
+}
+ol {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  padding: 0;
+}
+li {
+  display: grid;
+  grid-template-columns: 26px 1fr;
+  align-items: center;
+  font: 22px Georgia;
+  gap: 6px;
+  padding: 14px 0 6px;
+  border-bottom: 1px solid #ccd4da;
+}
+b {
+  grid-column: 2;
+  min-height: 26px;
+  color: #17654f;
+}
+a {
+  color: #214aa7;
+}
+footer p {
+  font-size: 16px;
+}
+hr {
+  border: 0;
+  border-top: 1px solid #ccd4da;
+  margin: 30px 0;
+}
+@media (max-width: 900px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+  header span {
+    font-size: 11px;
+  }
+}
+@media (max-width: 500px) {
+  ol {
+    grid-template-columns: 1fr;
+  }
+  header {
+    flex-wrap: wrap;
+  }
+}
+@media print {
+  header,
+  .intro,
+  article,
+  footer,
+  .controls {
+    display: none;
+  }
+  .grid {
+    display: block;
+  }
+  .sheet {
+    border: 0;
+    padding: 0;
+  }
+  body {
+    background: white;
+  }
+  ol {
+    grid-template-columns: 1fr 1fr;
+  }
+  li {
+    padding: 28px 0;
+  }
+}

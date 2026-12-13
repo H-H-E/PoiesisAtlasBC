@@ -1,0 +1,41 @@
+[
+  {
+    "id": "mixed",
+    "title": "Improper fractions",
+    "grade": 6,
+    "requires": [],
+    "objective": "Express a fraction greater than one as a mixed number.",
+    "example": "7/4 = 1 ¾",
+    "error": "7/4 = 1 ⅓",
+    "probe": "After making a whole from four quarters, what size are the three pieces left over?",
+    "support": "Draw seven equal quarter tiles. Circle four to make a whole. Label the three remaining pieces in quarters, then try 9/4 without the drawing.",
+    "activity": "Build 7/4 with paper strips and mark its position on a line from 0 to 2.",
+    "instruction": "Write each fraction as a mixed number."
+  },
+  {
+    "id": "compare",
+    "title": "Comparing fractions",
+    "grade": 7,
+    "requires": ["mixed"],
+    "objective": "Use common units or benchmarks to compare fractions on a number line.",
+    "example": "3/5 > 1/2",
+    "error": "1/8 > 1/6",
+    "probe": "If we cut two identical strips into six and eight equal parts, which strip has the longer pieces?",
+    "support": "Line up both strips at zero. Mark one piece on each, then compare the positions. Try again with 3/8 and 3/6.",
+    "activity": "Place 7/4, 1.6 and 150% on the same line. Explain the order using a shared benchmark.",
+    "instruction": "Fill each blank with < or >."
+  },
+  {
+    "id": "add",
+    "title": "Adding fractions",
+    "grade": 8,
+    "requires": ["compare"],
+    "objective": "Rename fractions in common units before combining them.",
+    "example": "1/2 + 1/3 = 5/6",
+    "error": "1/2 + 1/3 = 2/5",
+    "probe": "Adding a positive amount to one half should move us right. Where is two fifths on a number line?",
+    "support": "Fold two identical strips into halves and thirds. Subdivide both into sixths. Count the shaded sixths together, then try 1/2 + 1/4.",
+    "activity": "Start at 7/4 and move forward 1/2. Label the endpoint and justify the size of the jump.",
+    "instruction": "Find each sum and simplify your answer."
+  }
+]

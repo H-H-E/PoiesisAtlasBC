@@ -1,0 +1,16 @@
+{
+  "name": "poiesis-atlas-bc",
+  "private": true,
+  "packageManager": "pnpm@11.25.0",
+  "scripts": {
+    "content": "python3 -m pipelines.compile",
+    "dev": "pnpm content && pnpm --filter @atlas/web dev",
+    "build": "pnpm content && turbo run build",
+    "test": "python3 -m unittest discover -s pipelines && node --test packages/practice/*.test.ts",
+    "check": "pnpm test && pnpm build"
+  },
+  "devDependencies": {
+    "turbo": "^2.6.0",
+    "prettier": "^3.6.0"
+  }
+}
