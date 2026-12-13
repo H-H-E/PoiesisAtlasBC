@@ -1,0 +1,9 @@
+{
+  "name": "@atlas/universe",
+  "type": "module",
+  "private": true,
+  "exports": "./src/generators/index.mjs",
+  "scripts": {
+    "test": "node tests/generators/validate-generators.mjs"
+  }
+}

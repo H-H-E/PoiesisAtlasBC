@@ -10,3 +10,9 @@ __pycache__/
 apps/web/generated.json
 apps/web/next-env.d.ts
 .DS_Store
+
+apps/web/public/lessons/
+apps/web/public/runtime/
+apps/web/public/fonts/
+apps/web/catalog.json
+apps/web/public/atlas/

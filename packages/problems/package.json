@@ -1,0 +1,17 @@
+{
+  "name": "@poiesis/math-engine",
+  "type": "module",
+  "private": true,
+  "exports": "./src/index.ts",
+  "scripts": {
+    "test": "node --import tsx --test tests/*.test.ts"
+  },
+  "dependencies": {
+    "fraction.js": "5.3.4",
+    "seedrandom": "3.0.5"
+  },
+  "devDependencies": {
+    "fast-check": "^4",
+    "tsx": "^4"
+  }
+}

@@ -3,18 +3,25 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
+    "test": "node --import tsx --test integration.test.mjs",
     "build": "next build --webpack"
   },
   "dependencies": {
     "@atlas/practice": "workspace:*",
     "next": "16.5.1",
     "react": "^19.2.0",
-    "react-dom": "^19.2.0"
+    "react-dom": "^19.2.0",
+    "@poiesis/math-engine": "workspace:*",
+    "@atlas/weaver": "workspace:*",
+    "@atlas/universe": "workspace:*",
+    "katex": "^0.16.22"
   },
   "devDependencies": {
     "typescript": "~5.9.3",
     "@types/react": "^19",
     "@types/react-dom": "^19",
-    "@types/node": "^24"
+    "@types/node": "^24",
+    "tsx": "^4",
+    "@types/katex": "^0.16.7"
   }
 }

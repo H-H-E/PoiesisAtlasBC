@@ -3,10 +3,10 @@
   "private": true,
   "packageManager": "pnpm@11.25.0",
   "scripts": {
-    "content": "python3 -m pipelines.compile",
+    "content": "python3 -m pipelines.compile && pnpm --filter @atlas/explained compile",
     "dev": "pnpm content && pnpm --filter @atlas/web dev",
     "build": "pnpm content && turbo run build",
-    "test": "python3 -m unittest discover -s pipelines && node --test packages/practice/*.test.ts",
+    "test": "pnpm --filter @atlas/web test && python3 -m unittest discover -s pipelines && node --test packages/practice/*.test.ts && pnpm -r --filter @atlas/weaver --filter @atlas/universe --filter @poiesis/math-engine test",
     "check": "pnpm test && pnpm build"
   },
   "devDependencies": {

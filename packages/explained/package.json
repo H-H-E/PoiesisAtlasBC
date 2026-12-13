@@ -1,0 +1,16 @@
+{
+  "name": "@atlas/explained",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "compile": "node --import tsx compile.ts"
+  },
+  "dependencies": {
+    "@fontsource/caveat": "^5",
+    "@fontsource/ibm-plex-sans": "^5",
+    "@fontsource/lora": "^5",
+    "esbuild": "^0.28.0",
+    "tsx": "^4",
+    "zod": "^4"
+  }
+}

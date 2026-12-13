@@ -2,7 +2,13 @@
   "tasks": {
     "build": {
       "dependsOn": ["^build"],
-      "inputs": ["$TURBO_DEFAULT$", "generated.json"],
+      "inputs": [
+        "$TURBO_DEFAULT$",
+        "generated.json",
+        "public/**",
+        "catalog.json",
+        "$TURBO_ROOT$/packages/**/src/**"
+      ],
       "outputs": ["out/**", ".next/**", "!.next/cache/**"]
     }
   }

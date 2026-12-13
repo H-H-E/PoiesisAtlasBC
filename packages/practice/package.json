@@ -2,5 +2,9 @@
   "name": "@atlas/practice",
   "private": true,
   "type": "module",
-  "exports": "./index.ts"
+  "exports": {
+    ".": "./index.ts",
+    "./equations": "./palgebra.ts",
+    "./facts": "./facts.ts"
+  }
 }

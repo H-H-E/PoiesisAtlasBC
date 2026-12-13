@@ -1,10 +1,18 @@
 # Poiesis Atlas BC
 
-A teacher-facing atlas of BC curriculum concepts, common errors, practice and instructional supports. Content processing happens before publication. Teachers can use the static site without an account, student records or a model API.
+A static teaching library for British Columbia. Search K–12 concepts, work through an interactive lesson, or print classroom practice. No account, model API or student records are needed.
 
-## Run the fractions pilot
+| Subject | Concepts | Connections |
+| --- | ---: | ---: |
+| Mathematics | 281 | 486 |
+| Science | 432 | 221 |
+| English Language Arts | 109 | 117 |
+| Social Studies | 232 | 165 |
+| **Total** | **1,054** | **989** |
 
-Use Node 24, Python 3.11+ (available as python3) and pnpm 11.25.0. Python uses the standard library.
+## Run locally
+
+Use Node 24, Python 3.11+ (available as python3) and pnpm 11.25.0.
 
 ```sh
 npm install --global pnpm@11.25.0
@@ -12,26 +20,24 @@ pnpm install --frozen-lockfile
 pnpm dev
 ```
 
-Visit http://localhost:3000. Select a grade, generate a set and print it. Showing answers changes the printout to a key. A set number reproduces the same questions for the same topic and generator version.
+Start at [localhost:3000](http://localhost:3000). Open [fraction operations](http://localhost:3000/?concept=8-fractions), try the interactive model and build a worksheet. Copy the worksheet URL to reproduce its settings. The key is hidden on load. Choose **Show answers** before printing a teacher copy.
 
-| Command | Result |
+| View | Includes |
 | --- | --- |
-| pnpm content | Validate data/fractions.json and regenerate the web manifest |
-| pnpm test | Run Python release tests and TypeScript arithmetic checks |
-| pnpm build | Compile content and export the Next.js site to apps/web/out |
-| pnpm check | Run tests and the production build |
+| Curriculum | Subject, grade and keyword filters, examples, checks, guidance, connected concepts and provincial source links |
+| Interactive lessons | 38 locally compiled Math Explained lessons with manipulable diagrams |
+| Worksheets | 216 options from five engines with seeded generation and printable keys |
+| Fraction lab | Original Grade 6–8 worksheets and split-grade number-line activity |
 
-Run pnpm content after editing pilot records during development. To preview the export, use `python3 -m http.server 8080 --directory apps/web/out`.
+The 216 options include alternate approaches to the same skill and some advanced mathematics beyond K–12. The 59 direct worksheet links are editorial suggestions. Use the separate worksheet search for the full library. Curriculum mappings and teaching suggestions await educator review. A correct arithmetic check does not establish grade suitability.
 
-## What's here
+## Build and verification
 
-- [Teacher app](apps/web/app) with three fraction topics, suggested diagnostic prompts, BC curriculum links and a shared number-line activity.
-- [Practice package](packages/practice) with deterministic mixed-number, comparison and addition generators.
-- [Content compiler](pipelines/compile.py) with a small, closed set of allowed grade and generator mappings.
-- [Architecture and next milestones](docs/architecture.md).
+- `pnpm content` validates subject packs and regenerates lesson HTML, browser bundles, fonts and data files. Rerun after editing source content.
+- `pnpm test` runs generator tests, cross-project integration checks and Python tests.
+- `pnpm build` compiles content and exports the static Next.js app to `apps/web/out`.
+- `pnpm check` runs the tests and production build. GitHub Actions runs it on pushes and pull requests.
 
-The examples are original drafts. Grade placement is an editorial mapping. Follow each curriculum link for the provincial wording. The prompts illustrate possibilities and cannot diagnose a learner. No third-party resource catalogue or research review has been published.
+To preview the export, run `python3 -m http.server 8080 --directory apps/web/out`. Serve the entire output at the root, preserving nested lesson index.html files and query strings.
 
-## Contributing
-
-Read [AGENTS.md](AGENTS.md) for the verification workflow. Please keep examples fictional and report generator issues with the topic, set number and expected result.
+See [integration notes and attribution](docs/integrations.md), [architecture](docs/architecture.md) and [contributor instructions](AGENTS.md).

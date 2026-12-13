@@ -1,10 +1,12 @@
 # One concept graph, five teacher tools
 
-## Pilot boundary
+## Current release
 
-The source of truth is data/fractions.json. The compiler validates unique IDs, grade assignments and backward links, adds official curriculum URLs and emits a deterministic manifest. The three IDs select browser-side math generators. The pilot sequence is an editorial suggestion. Earlier topics are useful review, not formally required prerequisites.
+Python validates and compiles the four curriculum packs into separate static files. The browser loads one subject at a time. Math Explained consumes the same mathematics graph for lesson navigation. The lesson compiler checks the content and generates 38 self-contained lesson pages sharing local JavaScript, CSS and fonts.
 
-The public site can be served from static storage. All computation after loading is local. Builds require Python and Node. There are no background jobs or private endpoints in the web app.
+The teacher app loads the worksheet builder on demand. Its adapter gives five generator sources a common question, answer, hint and worked-solution interface. Original assessment oracles stay with their engines. The fraction pilot is still available as a distinct split-grade lab.
+
+See [integrations](integrations.md) for provenance, coverage limits and verification.
 
 ## Planned modules
 
@@ -28,4 +30,4 @@ Keep curriculum statements distinct from interpretations. Model agreement alone 
 
 ## Next engineering milestone
 
-Replace the closed pilot map with a versioned concept schema and generator registry. Validate references and cycle detection independently of grade order. Use the three pilot concepts as regression fixtures. Add one reviewed external resource and one source-backed misconception before expanding topic coverage.
+Version the shared concept schema and extend the reviewed concept-to-generator crosswalk. Validate references and cycle detection independently of grade order. Use the three pilot concepts as regression fixtures. Add one reviewed external resource and one source-backed misconception before expanding topic coverage.

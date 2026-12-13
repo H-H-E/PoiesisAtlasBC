@@ -1,0 +1,2130 @@
+[
+ {
+  "id": "PYP-GEO-001",
+  "name": "Identify, name, and sort 2D and 3D shapes by properties",
+  "description": "Recognise and classify shapes (triangles, quadrilaterals, polygons, prisms, pyramids) by sides, angles, faces, edges, and vertices.",
+  "programme": "PYP",
+  "introGrade": 1,
+  "masteryGrade": 3,
+  "domain": "Geometry (plane & coordinate)",
+  "topic": "Shape Recognition",
+  "subtopic": "2D and 3D Shape Properties",
+  "difficulty": "2/10",
+  "ccss": [],
+  "prerequisites": [],
+  "related": [
+   "PYP-GEO-002",
+   "PYP-GEO-003"
+  ],
+  "source": "IB PYP Scope & Sequence Phase 1-3"
+ },
+ {
+  "id": "PYP-MEAS-001",
+  "name": "Measure length using standard units and tools (ruler, tape measure)",
+  "description": "Read and record length measurements in mm, cm, m, or imperial units using standard measuring instruments.",
+  "programme": "PYP",
+  "introGrade": 1,
+  "masteryGrade": 3,
+  "domain": "Measurement (length, area, volume, time, money)",
+  "topic": "Length",
+  "subtopic": "Direct Measurement",
+  "difficulty": "2/10",
+  "ccss": [
+   "2.MD.A.1",
+   "3.MD.B.4"
+  ],
+  "prerequisites": [
+   "PYP-NUM-001"
+  ],
+  "related": [
+   "PYP-MEAS-002"
+  ],
+  "source": "IB PYP Scope & Sequence Phase 1-3"
+ },
+ {
+  "id": "PYP-MEAS-003",
+  "name": "Read and tell time to the minute on analog and digital clocks",
+  "description": "Determine and record time in hours, minutes (and seconds) using analog and 12/24-hour digital formats.",
+  "programme": "PYP",
+  "introGrade": 1,
+  "masteryGrade": 3,
+  "domain": "Measurement (length, area, volume, time, money)",
+  "topic": "Time",
+  "subtopic": "Reading & Telling Time",
+  "difficulty": "2/10",
+  "ccss": [
+   "2.MD.A.7",
+   "3.MD.A.1"
+  ],
+  "prerequisites": [
+   "PYP-NUM-001"
+  ],
+  "related": [
+   "PYP-MEAS-004"
+  ],
+  "source": "IB PYP Scope & Sequence Phase 1-3"
+ },
+ {
+  "id": "PYP-NUM-001",
+  "name": "Count objects in a structured or unstructured set",
+  "description": "Determine the total number of items in a visual array or group using one-to-one correspondence up to 20.",
+  "programme": "PYP",
+  "introGrade": 1,
+  "masteryGrade": 1,
+  "domain": "Number & Arithmetic",
+  "topic": "Early Number & Counting",
+  "subtopic": "One-to-One Correspondence",
+  "difficulty": "1/10",
+  "ccss": [
+   "K.CC"
+  ],
+  "prerequisites": [],
+  "related": [
+   "PYP-NUM-002",
+   "PYP-NUM-003",
+   "PYP-NUM-004"
+  ],
+  "source": "IB PYP Mathematics Scope and Sequence, Number Strand Phase 1"
+ },
+ {
+  "id": "PYP-NUM-002",
+  "name": "Compare and order cardinal numbers up to 100",
+  "description": "Determine which of two numbers is larger or arrange a set of numbers in ascending/descending order.",
+  "programme": "PYP",
+  "introGrade": 1,
+  "masteryGrade": 2,
+  "domain": "Number & Arithmetic",
+  "topic": "Comparing Numbers",
+  "subtopic": "Order & Magnitude",
+  "difficulty": "1/10",
+  "ccss": [
+   "1.NBT.B.3"
+  ],
+  "prerequisites": [
+   "PYP-NUM-001"
+  ],
+  "related": [
+   "PYP-NUM-004",
+   "PYP-NUM-006"
+  ],
+  "source": "IB PYP Scope & Sequence Phase 1 Number"
+ },
+ {
+  "id": "PYP-NUM-003",
+  "name": "Identify number bonds and part-whole relationships up to 20",
+  "description": "Find the missing addend in a part-whole diagram or addition equality.",
+  "programme": "PYP",
+  "introGrade": 1,
+  "masteryGrade": 2,
+  "domain": "Number & Arithmetic",
+  "topic": "Number Bonds",
+  "subtopic": "Part-Whole Relationships",
+  "difficulty": "2/10",
+  "ccss": [
+   "K.OA.A.4"
+  ],
+  "prerequisites": [
+   "PYP-NUM-001"
+  ],
+  "related": [
+   "PYP-NUM-005",
+   "PYP-NUM-006"
+  ],
+  "source": "IB PYP Scope & Sequence Phase 1 Number"
+ },
+ {
+  "id": "PYP-PAT-001",
+  "name": "Recognise, extend, and describe growing/shrinking visual number patterns",
+  "description": "Identify a pattern in a sequence of numbers, shapes, or diagrams, predict the next terms, and describe the rule.",
+  "programme": "PYP",
+  "introGrade": 1,
+  "masteryGrade": 3,
+  "domain": "Patterns & Investigations",
+  "topic": "Pattern Recognition",
+  "subtopic": "Number and Visual Patterns",
+  "difficulty": "2/10",
+  "ccss": [
+   "4.OA.C.5",
+   "4.OA.B.4"
+  ],
+  "prerequisites": [
+   "PYP-NUM-001"
+  ],
+  "related": [
+   "PYP-PAT-002",
+   "MYP-ALG-010"
+  ],
+  "source": "IB PYP Scope & Sequence Phase 1-3"
+ },
+ {
+  "id": "PYP-STAT-001",
+  "name": "Collect, sort, and represent data using tally charts, pictographs, and bar charts",
+  "description": "Gather categorical data, count frequencies using tally marks, and display in a pictograph or bar chart.",
+  "programme": "PYP",
+  "introGrade": 1,
+  "masteryGrade": 3,
+  "domain": "Statistics & Data Handling",
+  "topic": "Data Handling",
+  "subtopic": "Data Collection and Display",
+  "difficulty": "2/10",
+  "ccss": [
+   "1.MD.C.4",
+   "2.MD.D.9",
+   "3.MD.B.3"
+  ],
+  "prerequisites": [
+   "PYP-NUM-001"
+  ],
+  "related": [
+   "PYP-STAT-002",
+   "PYP-STAT-003"
+  ],
+  "source": "IB PYP Scope & Sequence Phase 1-3"
+ },
+ {
+  "id": "PYP-FRAC-001",
+  "name": "Recognise and write fractions as part of a whole or set",
+  "description": "Identify the fraction (numerator/denominator) of a shaded region or a counted portion of a discrete set.",
+  "programme": "PYP",
+  "introGrade": 2,
+  "masteryGrade": 3,
+  "domain": "Fractions, Decimals, Percentages & Ratios",
+  "topic": "Fractions",
+  "subtopic": "Concept Introduction",
+  "difficulty": "2/10",
+  "ccss": [
+   "3.NF.A.1"
+  ],
+  "prerequisites": [
+   "PYP-NUM-001"
+  ],
+  "related": [
+   "PYP-FRAC-002",
+   "PYP-FRAC-003"
+  ],
+  "source": "IB PYP Scope & Sequence Phase 2"
+ },
+ {
+  "id": "PYP-GEO-003",
+  "name": "Identify and construct lines of symmetry and reflective patterns",
+  "description": "Determine the lines of symmetry in 2D shapes and patterns; complete reflective patterns using a mirror line.",
+  "programme": "PYP",
+  "introGrade": 2,
+  "masteryGrade": 4,
+  "domain": "Geometry (plane & coordinate)",
+  "topic": "Symmetry",
+  "subtopic": "Reflective Symmetry",
+  "difficulty": "2/10",
+  "ccss": [],
+  "prerequisites": [
+   "PYP-GEO-001"
+  ],
+  "related": [
+   "PYP-GEO-001",
+   "PYP-GEO-004"
+  ],
+  "source": "IB PYP Scope & Sequence Phase 2-3"
+ },
+ {
+  "id": "PYP-MEAS-006",
+  "name": "Calculate and apply money calculations including making change",
+  "description": "Add, subtract, multiply, and divide monetary values; calculate change and total cost in shopping contexts.",
+  "programme": "PYP",
+  "introGrade": 2,
+  "masteryGrade": 4,
+  "domain": "Measurement (length, area, volume, time, money)",
+  "topic": "Money",
+  "subtopic": "Calculations & Change",
+  "difficulty": "3/10",
+  "ccss": [
+   "2.MD.C.8",
+   "4.MD.A.2"
+  ],
+  "prerequisites": [
+   "PYP-NUM-006",
+   "PYP-NUM-007"
+  ],
+  "related": [
+   "PYP-FRAC-007"
+  ],
+  "source": "IB PYP Scope & Sequence Phase 2-4"
+ },
+ {
+  "id": "PYP-NUM-004",
+  "name": "Decompose a number into place-value components",
+  "description": "Express a multi-digit integer in expanded form or identify the place value of a specific digit (hundreds, tens, units).",
+  "programme": "PYP",
+  "introGrade": 2,
+  "masteryGrade": 3,
+  "domain": "Number & Arithmetic",
+  "topic": "Place Value",
+  "subtopic": "Expanded Form & Decomposing",
+  "difficulty": "2/10",
+  "ccss": [
+   "2.NBT.A.3"
+  ],
+  "prerequisites": [
+   "PYP-NUM-001"
+  ],
+  "related": [
+   "PYP-NUM-005",
+   "PYP-NUM-006",
+   "PYP-NUM-008"
+  ],
+  "source": "IB PYP Scope & Sequence Phase 2 Number"
+ },
+ {
+  "id": "PYP-NUM-006",
+  "name": "Add multi-digit whole numbers using column algorithm with regrouping",
+  "description": "Compute sum of two or more 3-digit or 4-digit integers vertically with carrying.",
+  "programme": "PYP",
+  "introGrade": 2,
+  "masteryGrade": 3,
+  "domain": "Number & Arithmetic",
+  "topic": "Addition",
+  "subtopic": "Column Addition Algorithm",
+  "difficulty": "3/10",
+  "ccss": [
+   "3.NBT.A.2",
+   "4.NBT.B.4"
+  ],
+  "prerequisites": [
+   "PYP-NUM-004"
+  ],
+  "related": [
+   "PYP-NUM-007",
+   "PYP-NUM-008",
+   "PYP-NUM-009"
+  ],
+  "source": "IB PYP Scope & Sequence Phase 2 Number"
+ },
+ {
+  "id": "PYP-NUM-007",
+  "name": "Subtract multi-digit whole numbers using column algorithm with regrouping",
+  "description": "Compute difference of multi-digit integers vertically with borrowing across zeros.",
+  "programme": "PYP",
+  "introGrade": 2,
+  "masteryGrade": 3,
+  "domain": "Number & Arithmetic",
+  "topic": "Subtraction",
+  "subtopic": "Column Subtraction Algorithm",
+  "difficulty": "3/10",
+  "ccss": [
+   "3.NBT.A.2",
+   "4.NBT.B.4"
+  ],
+  "prerequisites": [
+   "PYP-NUM-006"
+  ],
+  "related": [
+   "PYP-NUM-006",
+   "PYP-NUM-008"
+  ],
+  "source": "IB PYP Scope & Sequence Phase 3 Number"
+ },
+ {
+  "id": "PYP-STAT-002",
+  "name": "Interpret data from bar charts, pictographs, and tables to answer questions",
+  "description": "Read and compare values displayed in charts/tables; answer 'how many more/fewer' and 'total' questions.",
+  "programme": "PYP",
+  "introGrade": 2,
+  "masteryGrade": 4,
+  "domain": "Statistics & Data Handling",
+  "topic": "Data Handling",
+  "subtopic": "Data Interpretation",
+  "difficulty": "2/10",
+  "ccss": [
+   "2.MD.D.10",
+   "3.MD.B.3"
+  ],
+  "prerequisites": [
+   "PYP-STAT-001"
+  ],
+  "related": [
+   "PYP-STAT-001"
+  ],
+  "source": "IB PYP Scope & Sequence Phase 2-4"
+ },
+ {
+  "id": "PYP-FRAC-002",
+  "name": "Represent a proper fraction using a visual area model or number line",
+  "description": "Shade a given fraction of a 2D shape or plot a fraction on a [0,1] number line.",
+  "programme": "PYP",
+  "introGrade": 3,
+  "masteryGrade": 4,
+  "domain": "Fractions, Decimals, Percentages & Ratios",
+  "topic": "Fractions",
+  "subtopic": "Visual Representation",
+  "difficulty": "2/10",
+  "ccss": [
+   "3.NF.A.2",
+   "3.NF.A.3"
+  ],
+  "prerequisites": [
+   "PYP-FRAC-001"
+  ],
+  "related": [
+   "PYP-FRAC-003",
+   "PYP-FRAC-004"
+  ],
+  "source": "IB PYP Scope & Sequence Phase 3 Number"
+ },
+ {
+  "id": "PYP-GEO-002",
+  "name": "Classify angles as acute, right, obtuse, straight, or reflex",
+  "description": "Measure or estimate an angle, and name it according to its measure in degrees.",
+  "programme": "PYP",
+  "introGrade": 3,
+  "masteryGrade": 4,
+  "domain": "Geometry (plane & coordinate)",
+  "topic": "Angles",
+  "subtopic": "Angle Classification & Measurement",
+  "difficulty": "2/10",
+  "ccss": [
+   "4.MD.C.5"
+  ],
+  "prerequisites": [
+   "PYP-GEO-001"
+  ],
+  "related": [
+   "PYP-GEO-003",
+   "PYP-GEO-004"
+  ],
+  "source": "IB PYP Scope & Sequence Phase 3"
+ },
+ {
+  "id": "PYP-MEAS-002",
+  "name": "Convert between metric units of length, mass, and capacity",
+  "description": "Apply metric prefixes (kilo-, centi-, milli-) to convert between related units within a single dimension.",
+  "programme": "PYP",
+  "introGrade": 3,
+  "masteryGrade": 5,
+  "domain": "Measurement (length, area, volume, time, money)",
+  "topic": "Unit Conversion",
+  "subtopic": "Metric System",
+  "difficulty": "3/10",
+  "ccss": [
+   "4.MD.A.1",
+   "5.MD.A.1"
+  ],
+  "prerequisites": [
+   "PYP-NUM-005"
+  ],
+  "related": [
+   "PYP-MEAS-001",
+   "PYP-MEAS-003"
+  ],
+  "source": "IB PYP Scope & Sequence Phase 3"
+ },
+ {
+  "id": "PYP-MEAS-004",
+  "name": "Calculate elapsed time and solve time-interval problems",
+  "description": "Find the duration between two times, or compute start/end time given a duration.",
+  "programme": "PYP",
+  "introGrade": 3,
+  "masteryGrade": 5,
+  "domain": "Measurement (length, area, volume, time, money)",
+  "topic": "Time",
+  "subtopic": "Elapsed Time",
+  "difficulty": "3/10",
+  "ccss": [
+   "3.MD.A.1",
+   "4.MD.A.2"
+  ],
+  "prerequisites": [
+   "PYP-MEAS-003"
+  ],
+  "related": [
+   "PYP-MEAS-003"
+  ],
+  "source": "IB PYP Scope & Sequence Phase 3-4"
+ },
+ {
+  "id": "PYP-MEAS-005",
+  "name": "Calculate perimeter and area of rectangles and composite shapes",
+  "description": "Apply formulas P = 2(l + w) and A = l*w for rectangles; decompose composite shapes into rectangles to find total area/perimeter.",
+  "programme": "PYP",
+  "introGrade": 3,
+  "masteryGrade": 5,
+  "domain": "Measurement (length, area, volume, time, money)",
+  "topic": "Area & Perimeter",
+  "subtopic": "Rectangles & Composite Shapes",
+  "difficulty": "4/10",
+  "ccss": [
+   "3.MD.C.5",
+   "3.MD.C.6",
+   "3.MD.C.7",
+   "4.MD.A.3"
+  ],
+  "prerequisites": [
+   "PYP-MEAS-001",
+   "PYP-NUM-006"
+  ],
+  "related": [
+   "PYP-GEO-002",
+   "MYP-MEAS-001"
+  ],
+  "source": "IB PYP Scope & Sequence Phase 3-4"
+ },
+ {
+  "id": "PYP-NUM-005",
+  "name": "Round whole numbers to the nearest 10, 100, or 1000",
+  "description": "Apply standard rounding rules to approximate a multi-digit integer.",
+  "programme": "PYP",
+  "introGrade": 3,
+  "masteryGrade": 4,
+  "domain": "Number & Arithmetic",
+  "topic": "Rounding & Estimation",
+  "subtopic": "Rounding Whole Numbers",
+  "difficulty": "2/10",
+  "ccss": [
+   "3.NBT.A.1",
+   "4.NBT.A.3"
+  ],
+  "prerequisites": [
+   "PYP-NUM-004"
+  ],
+  "related": [
+   "PYP-NUM-010",
+   "PYP-NUM-008"
+  ],
+  "source": "IB PYP Scope & Sequence Phase 3 Number"
+ },
+ {
+  "id": "PYP-NUM-008",
+  "name": "Multiply multi-digit whole numbers using standard algorithm",
+  "description": "Calculate product of a multi-digit number by a 1-digit or 2-digit multiplier.",
+  "programme": "PYP",
+  "introGrade": 3,
+  "masteryGrade": 4,
+  "domain": "Number & Arithmetic",
+  "topic": "Multiplication",
+  "subtopic": "Multiplication Algorithm",
+  "difficulty": "4/10",
+  "ccss": [
+   "4.NBT.B.5",
+   "5.NBT.B.5"
+  ],
+  "prerequisites": [
+   "PYP-NUM-006"
+  ],
+  "related": [
+   "PYP-NUM-009",
+   "PYP-NUM-006"
+  ],
+  "source": "IB PYP Scope & Sequence Phase 3 Number"
+ },
+ {
+  "id": "PYP-NUM-010",
+  "name": "Estimate the result of multi-step arithmetic calculations",
+  "description": "Use rounded values to quickly estimate outcome of arithmetic expressions before performing exact computation.",
+  "programme": "PYP",
+  "introGrade": 3,
+  "masteryGrade": 5,
+  "domain": "Number & Arithmetic",
+  "topic": "Estimation",
+  "subtopic": "Mental Estimation Strategies",
+  "difficulty": "2/10",
+  "ccss": [
+   "4.OA.A.3",
+   "5.OA.A.1"
+  ],
+  "prerequisites": [
+   "PYP-NUM-005"
+  ],
+  "related": [
+   "PYP-NUM-005"
+  ],
+  "source": "IB PYP Scope & Sequence Phase 3 Number"
+ },
+ {
+  "id": "PYP-FRAC-003",
+  "name": "Identify equivalent fractions using visual models or multiplication",
+  "description": "Determine whether two given fractions are equivalent or find an unknown numerator/denominator to create an equivalent fraction.",
+  "programme": "PYP",
+  "introGrade": 4,
+  "masteryGrade": 5,
+  "domain": "Fractions, Decimals, Percentages & Ratios",
+  "topic": "Fractions",
+  "subtopic": "Equivalent Fractions",
+  "difficulty": "3/10",
+  "ccss": [
+   "4.NF.A.1"
+  ],
+  "prerequisites": [
+   "PYP-FRAC-002"
+  ],
+  "related": [
+   "PYP-FRAC-004",
+   "PYP-FRAC-005"
+  ],
+  "source": "IB PYP Scope & Sequence Phase 4 Number"
+ },
+ {
+  "id": "PYP-FRAC-004",
+  "name": "Compare and order fractions with like and unlike denominators",
+  "description": "Determine which of two fractions is greater, or arrange a set of fractions in ascending/descending order using common denominators or benchmarks.",
+  "programme": "PYP",
+  "introGrade": 4,
+  "masteryGrade": 5,
+  "domain": "Fractions, Decimals, Percentages & Ratios",
+  "topic": "Fractions",
+  "subtopic": "Comparison & Ordering",
+  "difficulty": "3/10",
+  "ccss": [
+   "4.NF.A.2"
+  ],
+  "prerequisites": [
+   "PYP-FRAC-003"
+  ],
+  "related": [
+   "PYP-FRAC-003",
+   "PYP-FRAC-005"
+  ],
+  "source": "IB PYP Scope & Sequence Phase 4"
+ },
+ {
+  "id": "PYP-GEO-004",
+  "name": "Identify and apply translations, rotations, and reflections",
+  "description": "Perform and recognise the three rigid transformations on 2D figures; describe the transformation that maps one figure to another.",
+  "programme": "PYP",
+  "introGrade": 4,
+  "masteryGrade": 5,
+  "domain": "Geometry (plane & coordinate)",
+  "topic": "Transformations",
+  "subtopic": "Translations, Rotations, Reflections",
+  "difficulty": "3/10",
+  "ccss": [],
+  "prerequisites": [
+   "PYP-GEO-003"
+  ],
+  "related": [
+   "PYP-GEO-003",
+   "MYP-GEO-005"
+  ],
+  "source": "IB PYP Scope & Sequence Phase 4"
+ },
+ {
+  "id": "PYP-GEO-005",
+  "name": "Read and plot points on a coordinate grid in the first quadrant",
+  "description": "Identify coordinates of a point and plot given coordinates in the first quadrant (x >= 0, y >= 0).",
+  "programme": "PYP",
+  "introGrade": 4,
+  "masteryGrade": 5,
+  "domain": "Geometry (plane & coordinate)",
+  "topic": "Coordinate Geometry",
+  "subtopic": "First Quadrant",
+  "difficulty": "2/10",
+  "ccss": [
+   "6.NS.C.6"
+  ],
+  "prerequisites": [
+   "PYP-NUM-001"
+  ],
+  "related": [
+   "MYP-GEO-001",
+   "MYP-FUN-001"
+  ],
+  "source": "IB PYP Scope & Sequence Phase 4"
+ },
+ {
+  "id": "PYP-NUM-009",
+  "name": "Divide multi-digit whole numbers using short/long division algorithm",
+  "description": "Compute quotient and remainder when dividing multi-digit integer by 1-digit or 2-digit divisor.",
+  "programme": "PYP",
+  "introGrade": 4,
+  "masteryGrade": 5,
+  "domain": "Number & Arithmetic",
+  "topic": "Division",
+  "subtopic": "Long Division Algorithm",
+  "difficulty": "4/10",
+  "ccss": [
+   "4.NBT.B.6",
+   "5.NBT.B.6",
+   "6.NS.B.2"
+  ],
+  "prerequisites": [
+   "PYP-NUM-008"
+  ],
+  "related": [
+   "PYP-NUM-008"
+  ],
+  "source": "IB PYP Scope & Sequence Phase 4 Number"
+ },
+ {
+  "id": "PYP-NUM-011",
+  "name": "Identify factors, multiples, and prime/composite numbers up to 100",
+  "description": "Classify a whole number as prime or composite, list its factors, and identify the first several multiples.",
+  "programme": "PYP",
+  "introGrade": 4,
+  "masteryGrade": 5,
+  "domain": "Number & Arithmetic",
+  "topic": "Number Theory",
+  "subtopic": "Factors, Multiples, Primes",
+  "difficulty": "3/10",
+  "ccss": [
+   "4.OA.B.4"
+  ],
+  "prerequisites": [
+   "PYP-NUM-008"
+  ],
+  "related": [
+   "PYP-NUM-009"
+  ],
+  "source": "IB PYP Scope & Sequence Phase 4 Number"
+ },
+ {
+  "id": "PYP-PAT-002",
+  "name": "Generate and interpret input-output tables and one-step function machines",
+  "description": "Apply a single arithmetic rule to inputs to generate outputs, and identify the rule from a table.",
+  "programme": "PYP",
+  "introGrade": 4,
+  "masteryGrade": 5,
+  "domain": "Patterns & Investigations",
+  "topic": "Function Machines",
+  "subtopic": "Input-Output Tables",
+  "difficulty": "3/10",
+  "ccss": [
+   "4.OA.C.5",
+   "5.OA.B.3"
+  ],
+  "prerequisites": [
+   "PYP-PAT-001"
+  ],
+  "related": [
+   "MYP-FUN-001",
+   "MYP-FUN-002"
+  ],
+  "source": "MYP Mathematics Framework"
+ },
+ {
+  "id": "PYP-FRAC-005",
+  "name": "Add and subtract fractions with unlike denominators",
+  "description": "Compute the sum or difference of two proper or improper fractions with different denominators.",
+  "programme": "PYP",
+  "introGrade": 5,
+  "masteryGrade": 5,
+  "domain": "Fractions, Decimals, Percentages & Ratios",
+  "topic": "Fractions",
+  "subtopic": "Fraction Arithmetic",
+  "difficulty": "4/10",
+  "ccss": [
+   "5.NF.A.1",
+   "5.NF.A.2"
+  ],
+  "prerequisites": [
+   "PYP-FRAC-003"
+  ],
+  "related": [
+   "PYP-FRAC-003",
+   "PYP-FRAC-006"
+  ],
+  "source": "MYP Mathematics Framework Number Strand"
+ },
+ {
+  "id": "PYP-FRAC-006",
+  "name": "Convert between fractions, decimals, and percentages",
+  "description": "Express a given number as a fraction, decimal, or percentage by place value and fraction/decimal equivalence.",
+  "programme": "PYP",
+  "introGrade": 5,
+  "masteryGrade": 5,
+  "domain": "Fractions, Decimals, Percentages & Ratios",
+  "topic": "Fractions, Decimals, Percentages",
+  "subtopic": "Equivalence",
+  "difficulty": "3/10",
+  "ccss": [
+   "4.NF.C.5",
+   "4.NF.C.6",
+   "6.RP.A.3"
+  ],
+  "prerequisites": [
+   "PYP-FRAC-002",
+   "PYP-NUM-005"
+  ],
+  "related": [
+   "PYP-FRAC-002",
+   "PYP-FRAC-005",
+   "PYP-FRAC-007"
+  ],
+  "source": "IB PYP Scope & Sequence Phase 4"
+ },
+ {
+  "id": "PYP-FRAC-007",
+  "name": "Calculate a percentage of a quantity and apply percentage increase/decrease",
+  "description": "Find p% of a number, or apply a percentage change (discount, tax, growth, decay) to a starting value.",
+  "programme": "PYP",
+  "introGrade": 5,
+  "masteryGrade": 5,
+  "domain": "Fractions, Decimals, Percentages & Ratios",
+  "topic": "Percentages",
+  "subtopic": "Percentage of a Quantity & Change",
+  "difficulty": "4/10",
+  "ccss": [
+   "6.RP.A.3",
+   "7.RP.A.3"
+  ],
+  "prerequisites": [
+   "PYP-FRAC-006"
+  ],
+  "related": [
+   "PYP-FRAC-006",
+   "MYP-FRAC-001"
+  ],
+  "source": "IB PYP Scope & Sequence Phase 4 / MYP Year 1"
+ },
+ {
+  "id": "PYP-FRAC-008",
+  "name": "Set up and solve simple ratio and proportion problems",
+  "description": "Form a ratio between two quantities, simplify to lowest terms, and solve for an unknown using proportion.",
+  "programme": "PYP",
+  "introGrade": 5,
+  "masteryGrade": 5,
+  "domain": "Fractions, Decimals, Percentages & Ratios",
+  "topic": "Ratio & Proportion",
+  "subtopic": "Direct Proportion",
+  "difficulty": "4/10",
+  "ccss": [
+   "6.RP.A.1",
+   "6.RP.A.2",
+   "7.RP.A.2"
+  ],
+  "prerequisites": [
+   "PYP-FRAC-006",
+   "PYP-NUM-009"
+  ],
+  "related": [
+   "MYP-FRAC-002",
+   "MYP-ALG-007"
+  ],
+  "source": "MYP Mathematics Framework"
+ },
+ {
+  "id": "PYP-GEO-006",
+  "name": "Calculate the area of triangles and parallelograms",
+  "description": "Apply area formulas A = 1/2 * b * h for triangles and A = b * h for parallelograms.",
+  "programme": "PYP",
+  "introGrade": 5,
+  "masteryGrade": 5,
+  "domain": "Geometry (plane & coordinate)",
+  "topic": "Area",
+  "subtopic": "Triangles and Parallelograms",
+  "difficulty": "3/10",
+  "ccss": [],
+  "prerequisites": [
+   "PYP-MEAS-005"
+  ],
+  "related": [
+   "PYP-MEAS-005",
+   "MYP-MEAS-002"
+  ],
+  "source": "MYP Mathematics Framework Measurement"
+ },
+ {
+  "id": "PYP-NUM-012",
+  "name": "Apply order of operations (BODMAS/PEMDAS) to multi-step integer expressions",
+  "description": "Evaluate an arithmetic expression containing brackets, exponents, multiplication/division, and addition/subtraction in the correct order.",
+  "programme": "PYP",
+  "introGrade": 5,
+  "masteryGrade": 5,
+  "domain": "Number & Arithmetic",
+  "topic": "Order of Operations",
+  "subtopic": "BODMAS / PEMDAS",
+  "difficulty": "3/10",
+  "ccss": [
+   "5.OA.A.1"
+  ],
+  "prerequisites": [
+   "PYP-NUM-006",
+   "PYP-NUM-007",
+   "PYP-NUM-008"
+  ],
+  "related": [
+   "PYP-NUM-008",
+   "PYP-NUM-007"
+  ],
+  "source": "IB PYP Scope & Sequence Phase 4 Number"
+ },
+ {
+  "id": "PYP-NUM-013",
+  "name": "Perform integer arithmetic with negative numbers",
+  "description": "Add, subtract, multiply, and divide positive and negative integers using number-line and chip-model reasoning.",
+  "programme": "PYP",
+  "introGrade": 5,
+  "masteryGrade": 5,
+  "domain": "Number & Arithmetic",
+  "topic": "Integers",
+  "subtopic": "Negative Number Operations",
+  "difficulty": "4/10",
+  "ccss": [
+   "6.NS.C.5",
+   "6.NS.C.6",
+   "7.NS.A.1"
+  ],
+  "prerequisites": [
+   "PYP-NUM-006",
+   "PYP-NUM-008"
+  ],
+  "related": [
+   "MYP-NUM-001",
+   "MYP-NUM-002"
+  ],
+  "source": "IB PYP Scope & Sequence Phase 4 Number"
+ },
+ {
+  "id": "PYP-STAT-003",
+  "name": "Calculate and interpret mean, median, mode, and range of a small dataset",
+  "description": "Find each measure of central tendency and the range, and explain what each represents for the data.",
+  "programme": "PYP",
+  "introGrade": 5,
+  "masteryGrade": 5,
+  "domain": "Statistics & Data Handling",
+  "topic": "Data Handling",
+  "subtopic": "Measures of Central Tendency",
+  "difficulty": "3/10",
+  "ccss": [
+   "6.SP.A.3",
+   "6.SP.B.5"
+  ],
+  "prerequisites": [
+   "PYP-STAT-002"
+  ],
+  "related": [
+   "PYP-STAT-002",
+   "MYP-STAT-001"
+  ],
+  "source": "IB PYP Scope & Sequence Phase 4"
+ },
+ {
+  "id": "MYP-ALG-001",
+  "name": "Simplify algebraic expressions using the distributive law and like-term collection",
+  "description": "Expand products of monomials with binomials and combine like terms.",
+  "programme": "MYP",
+  "introGrade": 6,
+  "masteryGrade": 7,
+  "domain": "Algebra & Equations",
+  "topic": "Algebra",
+  "subtopic": "Algebraic Manipulation",
+  "difficulty": "3/10",
+  "ccss": [
+   "6.EE.A.3",
+   "7.EE.A.1"
+  ],
+  "prerequisites": [
+   "PYP-NUM-012"
+  ],
+  "related": [
+   "MYP-ALG-002",
+   "MYP-ALG-003"
+  ],
+  "source": "IB MYP eAssessment Specimen Paper Criterion A"
+ },
+ {
+  "id": "MYP-ALG-002",
+  "name": "Substitute numerical values into algebraic expressions and formulas",
+  "description": "Replace variables with given values and evaluate the resulting expression.",
+  "programme": "MYP",
+  "introGrade": 6,
+  "masteryGrade": 7,
+  "domain": "Algebra & Equations",
+  "topic": "Algebra",
+  "subtopic": "Substitution",
+  "difficulty": "3/10",
+  "ccss": [
+   "6.EE.A.2",
+   "6.EE.B.5"
+  ],
+  "prerequisites": [
+   "MYP-ALG-001"
+  ],
+  "related": [
+   "MYP-ALG-001",
+   "MYP-FUN-001"
+  ],
+  "source": "IB MYP eAssessment Criterion A"
+ },
+ {
+  "id": "MYP-FRAC-001",
+  "name": "Perform operations on rational numbers in fractional form",
+  "description": "Add, subtract, multiply, and divide fractions and mixed numbers including sign handling.",
+  "programme": "MYP",
+  "introGrade": 6,
+  "masteryGrade": 8,
+  "domain": "Fractions, Decimals, Percentages & Ratios",
+  "topic": "Fractions",
+  "subtopic": "Rational Number Operations",
+  "difficulty": "4/10",
+  "ccss": [
+   "7.NS.A.1",
+   "7.NS.A.2",
+   "7.NS.A.3"
+  ],
+  "prerequisites": [
+   "PYP-FRAC-005"
+  ],
+  "related": [
+   "MYP-NUM-001",
+   "MYP-NUM-002"
+  ],
+  "source": "IB MYP eAssessment Specimen Paper Criterion A"
+ },
+ {
+  "id": "MYP-NUM-001",
+  "name": "Add and subtract rational numbers including negatives",
+  "description": "Apply sign rules to add and subtract positive and negative integers, decimals, and fractions.",
+  "programme": "MYP",
+  "introGrade": 6,
+  "masteryGrade": 7,
+  "domain": "Number & Arithmetic",
+  "topic": "Number Operations",
+  "subtopic": "Rational Number Arithmetic",
+  "difficulty": "3/10",
+  "ccss": [
+   "7.NS.A.1",
+   "7.NS.A.3"
+  ],
+  "prerequisites": [
+   "PYP-NUM-013"
+  ],
+  "related": [
+   "MYP-NUM-002",
+   "MYP-NUM-003"
+  ],
+  "source": "IB MYP eAssessment Specimen Paper Criterion A"
+ },
+ {
+  "id": "MYP-NUM-002",
+  "name": "Multiply and divide rational numbers including negatives",
+  "description": "Apply sign rules to multiply and divide positive and negative integers, decimals, and fractions.",
+  "programme": "MYP",
+  "introGrade": 6,
+  "masteryGrade": 7,
+  "domain": "Number & Arithmetic",
+  "topic": "Number Operations",
+  "subtopic": "Multiplication & Division of Signed Numbers",
+  "difficulty": "3/10",
+  "ccss": [
+   "7.NS.A.2"
+  ],
+  "prerequisites": [
+   "MYP-NUM-001"
+  ],
+  "related": [
+   "MYP-NUM-001",
+   "MYP-NUM-003"
+  ],
+  "source": "IB MYP eAssessment Specimen Paper Criterion A"
+ },
+ {
+  "id": "MYP-NUM-003",
+  "name": "Calculate with and convert between fractions, decimals, and percentages",
+  "description": "Operate on rationals in any of the three forms, converting as needed to enable computation.",
+  "programme": "MYP",
+  "introGrade": 6,
+  "masteryGrade": 8,
+  "domain": "Number & Arithmetic",
+  "topic": "Number Operations",
+  "subtopic": "FDP Equivalence & Conversion",
+  "difficulty": "4/10",
+  "ccss": [
+   "7.NS.A.2",
+   "7.EE.A.1"
+  ],
+  "prerequisites": [
+   "PYP-FRAC-006"
+  ],
+  "related": [
+   "MYP-NUM-001",
+   "MYP-NUM-002"
+  ],
+  "source": "IB MYP eAssessment Specimen Paper Criterion A"
+ },
+ {
+  "id": "MYP-NUM-005",
+  "name": "Use estimation and significant figures to check reasonableness",
+  "description": "Apply rounding, order-of-magnitude estimates, and significant-figure rules to validate calculations.",
+  "programme": "MYP",
+  "introGrade": 6,
+  "masteryGrade": 9,
+  "domain": "Number & Arithmetic",
+  "topic": "Number Operations",
+  "subtopic": "Estimation & Significant Figures",
+  "difficulty": "3/10",
+  "ccss": [
+   "8.EE.A.4"
+  ],
+  "prerequisites": [
+   "PYP-NUM-010"
+  ],
+  "related": [
+   "MYP-NUM-003"
+  ],
+  "source": "IB MYP eAssessment Specimen Paper Criterion A"
+ },
+ {
+  "id": "MYP-STAT-001",
+  "name": "Construct and interpret frequency tables, stem-and-leaf plots, and histograms",
+  "description": "Organise data into intervals; represent via frequency table, stem-leaf, or histogram; interpret.",
+  "programme": "MYP",
+  "introGrade": 6,
+  "masteryGrade": 8,
+  "domain": "Statistics & Data Handling",
+  "topic": "Statistics",
+  "subtopic": "Data Organisation & Display",
+  "difficulty": "3/10",
+  "ccss": [
+   "6.SP.A.2",
+   "6.SP.B.4"
+  ],
+  "prerequisites": [
+   "PYP-STAT-003"
+  ],
+  "related": [
+   "MYP-STAT-002"
+  ],
+  "source": "IB MYP eAssessment Specimen Paper Criterion A"
+ },
+ {
+  "id": "MYP-ALG-003",
+  "name": "Solve linear equations in one variable including brackets and fractional coefficients",
+  "description": "Apply inverse operations to isolate a variable in a single-variable first-degree equation.",
+  "programme": "MYP",
+  "introGrade": 7,
+  "masteryGrade": 8,
+  "domain": "Algebra & Equations",
+  "topic": "Algebra",
+  "subtopic": "Linear Equations",
+  "difficulty": "4/10",
+  "ccss": [
+   "8.EE.C.7",
+   "8.EE.C"
+  ],
+  "prerequisites": [
+   "MYP-ALG-001"
+  ],
+  "related": [
+   "MYP-ALG-004",
+   "MYP-ALG-005"
+  ],
+  "source": "IB MYP eAssessment Specimen Paper Criterion A"
+ },
+ {
+  "id": "MYP-ALG-005",
+  "name": "Construct a linear equation or inequality from a real-world context and solve it",
+  "description": "Translate a verbal situation into a linear equation/inequality, solve, and interpret the result.",
+  "programme": "MYP",
+  "introGrade": 7,
+  "masteryGrade": 9,
+  "domain": "Algebra & Equations",
+  "topic": "Algebra",
+  "subtopic": "Linear Modelling",
+  "difficulty": "5/10",
+  "ccss": [
+   "8.EE.C.8"
+  ],
+  "prerequisites": [
+   "MYP-ALG-003"
+  ],
+  "related": [
+   "MYP-ALG-003",
+   "MYP-FUN-005"
+  ],
+  "source": "IB MYP eAssessment Criterion D Exemplar"
+ },
+ {
+  "id": "MYP-FRAC-002",
+  "name": "Solve proportion and percentage problems algebraically",
+  "description": "Set up and solve equations involving percentages, ratios, and direct/inverse proportion.",
+  "programme": "MYP",
+  "introGrade": 7,
+  "masteryGrade": 9,
+  "domain": "Fractions, Decimals, Percentages & Ratios",
+  "topic": "Fractions & Proportion",
+  "subtopic": "Percentage & Ratio Equations",
+  "difficulty": "5/10",
+  "ccss": [
+   "7.RP.A.2",
+   "7.RP.A.3"
+  ],
+  "prerequisites": [
+   "MYP-NUM-004"
+  ],
+  "related": [
+   "MYP-FRAC-001",
+   "MYP-ALG-005"
+  ],
+  "source": "IB MYP eAssessment Criterion D Exemplar"
+ },
+ {
+  "id": "MYP-FRAC-003",
+  "name": "Convert and compare numbers in standard form (scientific notation)",
+  "description": "Express very large/small numbers in standard form a x 10^n, and compare/operate on them.",
+  "programme": "MYP",
+  "introGrade": 7,
+  "masteryGrade": 9,
+  "domain": "Fractions, Decimals, Percentages & Ratios",
+  "topic": "Number Operations",
+  "subtopic": "Standard Form (Scientific Notation)",
+  "difficulty": "4/10",
+  "ccss": [
+   "8.EE.A.3",
+   "8.EE.A.4"
+  ],
+  "prerequisites": [
+   "MYP-NUM-006"
+  ],
+  "related": [
+   "MYP-NUM-006"
+  ],
+  "source": "IB MYP eAssessment Specimen Paper Criterion A"
+ },
+ {
+  "id": "MYP-FRAC-004",
+  "name": "Apply percentage profit, loss, discount, and interest formulas",
+  "description": "Calculate profit/loss, selling price after discount, simple and compound interest.",
+  "programme": "MYP",
+  "introGrade": 7,
+  "masteryGrade": 9,
+  "domain": "Fractions, Decimals, Percentages & Ratios",
+  "topic": "Fractions & Proportion",
+  "subtopic": "Commercial Percentage",
+  "difficulty": "5/10",
+  "ccss": [
+   "7.RP.A.3"
+  ],
+  "prerequisites": [
+   "MYP-FRAC-002"
+  ],
+  "related": [
+   "MYP-FIN-001",
+   "MYP-FIN-002"
+  ],
+  "source": "IB MYP eAssessment Criterion D Exemplar"
+ },
+ {
+  "id": "MYP-FUN-001",
+  "name": "Identify and use function notation including domain and range",
+  "description": "Evaluate f(x) for given x, state domain (allowed inputs) and range (resulting outputs).",
+  "programme": "MYP",
+  "introGrade": 7,
+  "masteryGrade": 9,
+  "domain": "Functions & Relations",
+  "topic": "Functions",
+  "subtopic": "Function Notation & Domain/Range",
+  "difficulty": "3/10",
+  "ccss": [],
+  "prerequisites": [
+   "MYP-ALG-002"
+  ],
+  "related": [
+   "MYP-FUN-002",
+   "MYP-FUN-007"
+  ],
+  "source": "IB MYP eAssessment Specimen Paper Criterion A"
+ },
+ {
+  "id": "MYP-FUN-002",
+  "name": "Plot linear and quadratic functions and identify their key features",
+  "description": "Sketch y = mx + b and y = ax^2 + bx + c; identify slope, intercepts, vertex, axis of symmetry.",
+  "programme": "MYP",
+  "introGrade": 7,
+  "masteryGrade": 9,
+  "domain": "Functions & Relations",
+  "topic": "Functions",
+  "subtopic": "Linear & Quadratic Graphs",
+  "difficulty": "4/10",
+  "ccss": [],
+  "prerequisites": [
+   "MYP-FUN-001"
+  ],
+  "related": [
+   "MYP-FUN-001",
+   "MYP-FUN-003"
+  ],
+  "source": "IB MYP eAssessment Specimen Paper Criterion A"
+ },
+ {
+  "id": "MYP-FUN-004",
+  "name": "Construct and interpret distance-time and speed-time graphs",
+  "description": "Plot motion as a function of time; identify constant/accelerating motion from graph shape.",
+  "programme": "MYP",
+  "introGrade": 7,
+  "masteryGrade": 9,
+  "domain": "Functions & Relations",
+  "topic": "Functions",
+  "subtopic": "Distance-Time & Speed-Time Graphs",
+  "difficulty": "4/10",
+  "ccss": [],
+  "prerequisites": [
+   "MYP-FUN-002"
+  ],
+  "related": [
+   "MYP-FUN-002",
+   "MYP-NUM-004"
+  ],
+  "source": "IB MYP eAssessment Criterion D Exemplar"
+ },
+ {
+  "id": "MYP-GEO-001",
+  "name": "Apply the Pythagorean theorem in 2D and 3D contexts",
+  "description": "Use a^2 + b^2 = c^2 to find unknown side of right triangle; extend to 3D via diagonal of box.",
+  "programme": "MYP",
+  "introGrade": 7,
+  "masteryGrade": 8,
+  "domain": "Geometry (plane & coordinate)",
+  "topic": "Geometry",
+  "subtopic": "Pythagorean Theorem",
+  "difficulty": "4/10",
+  "ccss": [],
+  "prerequisites": [
+   "MYP-NUM-001"
+  ],
+  "related": [
+   "MYP-GEO-002",
+   "MYP-GEO-003"
+  ],
+  "source": "IB MYP eAssessment Specimen Paper Criterion A"
+ },
+ {
+  "id": "MYP-GEO-004",
+  "name": "Calculate angle properties of parallel lines, triangles, and quadrilaterals",
+  "description": "Apply corresponding/alternate/co-interior angle rules, triangle angle sum, and quadrilateral angle sum.",
+  "programme": "MYP",
+  "introGrade": 7,
+  "masteryGrade": 9,
+  "domain": "Geometry (plane & coordinate)",
+  "topic": "Geometry",
+  "subtopic": "Angle Properties",
+  "difficulty": "4/10",
+  "ccss": [],
+  "prerequisites": [
+   "PYP-GEO-002"
+  ],
+  "related": [
+   "PYP-GEO-002",
+   "MYP-GEO-005"
+  ],
+  "source": "IB MYP eAssessment Specimen Paper Criterion A"
+ },
+ {
+  "id": "MYP-GEO-005",
+  "name": "Find areas and perimeters of 2D shapes including circles, sectors, and trapeziums",
+  "description": "Apply standard area/perimeter formulas; extend to composite shapes and circle sectors.",
+  "programme": "MYP",
+  "introGrade": 7,
+  "masteryGrade": 9,
+  "domain": "Geometry (plane & coordinate)",
+  "topic": "Mensuration",
+  "subtopic": "Area & Perimeter of 2D Shapes",
+  "difficulty": "4/10",
+  "ccss": [],
+  "prerequisites": [
+   "PYP-MEAS-005"
+  ],
+  "related": [
+   "MYP-MEAS-001",
+   "MYP-MEAS-002"
+  ],
+  "source": "IB MYP eAssessment Specimen Paper Criterion A"
+ },
+ {
+  "id": "MYP-NUM-004",
+  "name": "Apply ratio, rate, and proportion in multi-step problems",
+  "description": "Form ratios and rates, simplify, and use proportion to solve for unknown in context.",
+  "programme": "MYP",
+  "introGrade": 7,
+  "masteryGrade": 9,
+  "domain": "Number & Arithmetic",
+  "topic": "Number Operations",
+  "subtopic": "Ratio, Rate, Proportion",
+  "difficulty": "5/10",
+  "ccss": [
+   "7.RP.A.1",
+   "7.RP.A.2",
+   "7.RP.A.3"
+  ],
+  "prerequisites": [
+   "PYP-FRAC-008"
+  ],
+  "related": [
+   "MYP-FRAC-002",
+   "MYP-ALG-007"
+  ],
+  "source": "IB MYP eAssessment Criterion D Exemplar"
+ },
+ {
+  "id": "MYP-NUM-006",
+  "name": "Apply exponent laws to simplify and evaluate expressions",
+  "description": "Use the laws of exponents (product, quotient, power, zero, negative) to simplify and evaluate.",
+  "programme": "MYP",
+  "introGrade": 7,
+  "masteryGrade": 9,
+  "domain": "Number & Arithmetic",
+  "topic": "Number Operations",
+  "subtopic": "Exponents & Powers",
+  "difficulty": "4/10",
+  "ccss": [
+   "8.EE.A.1"
+  ],
+  "prerequisites": [
+   "MYP-NUM-001"
+  ],
+  "related": [
+   "MYP-ALG-001",
+   "MYP-ALG-002"
+  ],
+  "source": "IB MYP eAssessment Specimen Paper Criterion A"
+ },
+ {
+  "id": "MYP-PROB-001",
+  "name": "Calculate theoretical probability of single and combined events",
+  "description": "Compute P(single event) = favourable/total; P(A and B), P(A or B), P(not A) using rules.",
+  "programme": "MYP",
+  "introGrade": 7,
+  "masteryGrade": 8,
+  "domain": "Probability",
+  "topic": "Probability",
+  "subtopic": "Theoretical Probability",
+  "difficulty": "4/10",
+  "ccss": [
+   "7.SP.C.5",
+   "7.SP.C.7",
+   "7.SP.C.8"
+  ],
+  "prerequisites": [
+   "MYP-NUM-001"
+  ],
+  "related": [
+   "MYP-PROB-002",
+   "MYP-PROB-003"
+  ],
+  "source": "IB MYP eAssessment Specimen Paper Criterion A"
+ },
+ {
+  "id": "MYP-PROB-002",
+  "name": "Construct and use sample space diagrams, Venn diagrams, and tree diagrams",
+  "description": "Enumerate outcomes systematically using a chosen diagram; compute probabilities.",
+  "programme": "MYP",
+  "introGrade": 7,
+  "masteryGrade": 9,
+  "domain": "Probability",
+  "topic": "Probability",
+  "subtopic": "Sample Spaces & Venn Diagrams",
+  "difficulty": "4/10",
+  "ccss": [
+   "7.SP.C.8",
+   "7.SP.C"
+  ],
+  "prerequisites": [
+   "MYP-PROB-001"
+  ],
+  "related": [
+   "MYP-PROB-001"
+  ],
+  "source": "IB MYP eAssessment Specimen Paper Criterion A"
+ },
+ {
+  "id": "MYP-STAT-002",
+  "name": "Calculate and interpret mean, median, mode, range, interquartile range, and standard deviation",
+  "description": "Compute measures of central tendency and spread; interpret in context.",
+  "programme": "MYP",
+  "introGrade": 7,
+  "masteryGrade": 9,
+  "domain": "Statistics & Data Handling",
+  "topic": "Statistics",
+  "subtopic": "Measures of Centre & Spread",
+  "difficulty": "4/10",
+  "ccss": [
+   "6.SP.A.3",
+   "6.SP.B.5"
+  ],
+  "prerequisites": [
+   "PYP-STAT-003"
+  ],
+  "related": [
+   "MYP-STAT-001"
+  ],
+  "source": "IB MYP eAssessment Specimen Paper Criterion A"
+ },
+ {
+  "id": "MYP-STAT-004",
+  "name": "Calculate and interpret relative frequency, empirical probability, and expected value",
+  "description": "Estimate probability from trials; compute expected value as sum of (value x probability).",
+  "programme": "MYP",
+  "introGrade": 7,
+  "masteryGrade": 9,
+  "domain": "Statistics & Data Handling",
+  "topic": "Probability & Statistics",
+  "subtopic": "Empirical Probability & Expected Value",
+  "difficulty": "4/10",
+  "ccss": [
+   "7.SP.C.5",
+   "7.SP.C.7"
+  ],
+  "prerequisites": [
+   "MYP-PROB-001"
+  ],
+  "related": [
+   "MYP-PROB-001",
+   "MYP-STAT-002"
+  ],
+  "source": "IB MYP eAssessment Specimen Paper Criterion A"
+ },
+ {
+  "id": "MYP-ALG-004",
+  "name": "Solve systems of two linear equations in two variables algebraically and graphically",
+  "description": "Find (x, y) satisfying both equations; use substitution, elimination, or graph intersection.",
+  "programme": "MYP",
+  "introGrade": 8,
+  "masteryGrade": 9,
+  "domain": "Algebra & Equations",
+  "topic": "Algebra",
+  "subtopic": "Simultaneous Equations",
+  "difficulty": "5/10",
+  "ccss": [
+   "8.EE.C.8",
+   "8.EE.C"
+  ],
+  "prerequisites": [
+   "MYP-ALG-003"
+  ],
+  "related": [
+   "MYP-ALG-003",
+   "MYP-FUN-005"
+  ],
+  "source": "IB MYP eAssessment Specimen Paper Criterion A"
+ },
+ {
+  "id": "MYP-ALG-006",
+  "name": "Solve linear inequalities in one variable and represent the solution on a number line",
+  "description": "Apply the same inverse operations as equations to inequalities; flip the sign when multiplying/dividing by negative.",
+  "programme": "MYP",
+  "introGrade": 8,
+  "masteryGrade": 9,
+  "domain": "Algebra & Equations",
+  "topic": "Algebra",
+  "subtopic": "Linear Inequalities",
+  "difficulty": "4/10",
+  "ccss": [
+   "6.EE.B.5",
+   "6.EE.B.8"
+  ],
+  "prerequisites": [
+   "MYP-ALG-003"
+  ],
+  "related": [
+   "MYP-ALG-003"
+  ],
+  "source": "IB MYP eAssessment Specimen Paper Criterion A"
+ },
+ {
+  "id": "MYP-ALG-007",
+  "name": "Factorise algebraic expressions by taking out common factors and grouping",
+  "description": "Identify common factors, factor them out, and apply grouping for 4-term expressions.",
+  "programme": "MYP",
+  "introGrade": 8,
+  "masteryGrade": 9,
+  "domain": "Algebra & Equations",
+  "topic": "Algebra",
+  "subtopic": "Factorisation Techniques",
+  "difficulty": "4/10",
+  "ccss": [
+   "8.EE.A.1"
+  ],
+  "prerequisites": [
+   "MYP-ALG-001"
+  ],
+  "related": [
+   "MYP-ALG-001",
+   "MYP-ALG-008"
+  ],
+  "source": "IB MYP eAssessment Specimen Paper Criterion A"
+ },
+ {
+  "id": "MYP-ALG-008",
+  "name": "Factorise quadratic expressions ax^2 + bx + c into linear factors",
+  "description": "Find two binomials whose product equals a quadratic trinomial.",
+  "programme": "MYP",
+  "introGrade": 8,
+  "masteryGrade": 9,
+  "domain": "Algebra & Equations",
+  "topic": "Algebra",
+  "subtopic": "Quadratic Factorisation",
+  "difficulty": "5/10",
+  "ccss": [],
+  "prerequisites": [
+   "MYP-ALG-007"
+  ],
+  "related": [
+   "MYP-ALG-007",
+   "MYP-ALG-009"
+  ],
+  "source": "IB MYP eAssessment Specimen Paper Criterion A"
+ },
+ {
+  "id": "MYP-ALG-010",
+  "name": "Investigate a visual or numerical pattern to generalise an nth-term rule",
+  "description": "Discover linear/quadratic general rule from a sequence of diagrams or numbers, with justification.",
+  "programme": "MYP",
+  "introGrade": 8,
+  "masteryGrade": 9,
+  "domain": "Algebra & Equations",
+  "topic": "Patterns & Functions",
+  "subtopic": "Pattern Generalisation",
+  "difficulty": "6/10",
+  "ccss": [],
+  "prerequisites": [
+   "MYP-ALG-001"
+  ],
+  "related": [
+   "Linear pattern ",
+   " Quadratic pattern ",
+   " Cubic pattern (Extended)"
+  ],
+  "source": "IB MYP Assessment Criteria, Criterion B"
+ },
+ {
+  "id": "MYP-ALG-012",
+  "name": "Use algebraic manipulation to rearrange formulas and change the subject of a formula",
+  "description": "Apply inverse operations to isolate a chosen variable in a formula.",
+  "programme": "MYP",
+  "introGrade": 8,
+  "masteryGrade": 10,
+  "domain": "Algebra & Equations",
+  "topic": "Algebra",
+  "subtopic": "Rearranging Formulas",
+  "difficulty": "4/10",
+  "ccss": [],
+  "prerequisites": [
+   "MYP-ALG-003"
+  ],
+  "related": [
+   "MYP-ALG-003"
+  ],
+  "source": "IB MYP eAssessment Specimen Paper Criterion A"
+ },
+ {
+  "id": "MYP-ALG-014",
+  "name": "Sketch and interpret linear, quadratic, cubic, and reciprocal graphs",
+  "description": "Plot key features (intercepts, vertex, asymptotes) and describe the graph's behaviour.",
+  "programme": "MYP",
+  "introGrade": 8,
+  "masteryGrade": 10,
+  "domain": "Algebra & Equations",
+  "topic": "Algebra",
+  "subtopic": "Graphing Functions",
+  "difficulty": "5/10",
+  "ccss": [],
+  "prerequisites": [
+   "MYP-FUN-001",
+   "MYP-FUN-007"
+  ],
+  "related": [
+   "MYP-FUN-001",
+   "MYP-FUN-007"
+  ],
+  "source": "IB MYP eAssessment Specimen Paper Criterion A"
+ },
+ {
+  "id": "MYP-ALG-015",
+  "name": "Use index laws to simplify and evaluate expressions with integer and fractional exponents",
+  "description": "Apply extended index laws including zero, negative, and fractional exponents.",
+  "programme": "MYP",
+  "introGrade": 8,
+  "masteryGrade": 10,
+  "domain": "Algebra & Equations",
+  "topic": "Algebra",
+  "subtopic": "Extended Index Laws",
+  "difficulty": "5/10",
+  "ccss": [],
+  "prerequisites": [
+   "MYP-NUM-006"
+  ],
+  "related": [
+   "MYP-NUM-006"
+  ],
+  "source": "IB MYP eAssessment Specimen Paper Criterion A"
+ },
+ {
+  "id": "MYP-FUN-003",
+  "name": "Apply function transformations: translations, reflections, and stretches",
+  "description": "Describe the effect of f(x + a), f(x) + b, -f(x), k*f(x), and f(kx) on the graph of f.",
+  "programme": "MYP",
+  "introGrade": 8,
+  "masteryGrade": 10,
+  "domain": "Functions & Relations",
+  "topic": "Functions",
+  "subtopic": "Transformations",
+  "difficulty": "5/10",
+  "ccss": [],
+  "prerequisites": [
+   "MYP-FUN-002"
+  ],
+  "related": [
+   "MYP-FUN-002"
+  ],
+  "source": "IB MYP eAssessment Specimen Paper Criterion A"
+ },
+ {
+  "id": "MYP-FUN-006",
+  "name": "Apply inverse proportion and direct variation models",
+  "description": "Recognise and use y = k/x and y = kx relationships, including joint and partial variation.",
+  "programme": "MYP",
+  "introGrade": 8,
+  "masteryGrade": 10,
+  "domain": "Functions & Relations",
+  "topic": "Functions",
+  "subtopic": "Inverse & Joint Variation",
+  "difficulty": "5/10",
+  "ccss": [
+   "7.RP.A.2",
+   "8.EE.B.5"
+  ],
+  "prerequisites": [
+   "MYP-FUN-001",
+   "MYP-NUM-004"
+  ],
+  "related": [
+   "MYP-FUN-001",
+   "MYP-NUM-004"
+  ],
+  "source": "IB MYP eAssessment Criterion D Exemplar"
+ },
+ {
+  "id": "MYP-GEO-002",
+  "name": "Apply the trigonometric ratios sine, cosine, and tangent in right triangles",
+  "description": "Use SOH-CAH-TOA to find unknown sides or angles in right triangles.",
+  "programme": "MYP",
+  "introGrade": 8,
+  "masteryGrade": 9,
+  "domain": "Geometry (plane & coordinate)",
+  "topic": "Trigonometry",
+  "subtopic": "Right-Triangle Trigonometry",
+  "difficulty": "5/10",
+  "ccss": [],
+  "prerequisites": [
+   "MYP-GEO-001"
+  ],
+  "related": [
+   "MYP-GEO-001",
+   "MYP-TRIG-001"
+  ],
+  "source": "IB MYP eAssessment Specimen Paper Criterion A"
+ },
+ {
+  "id": "MYP-GEO-006",
+  "name": "Calculate surface area and volume of 3D solids (prisms, cylinders, cones, spheres)",
+  "description": "Apply surface area and volume formulas for standard 3D solids; solve for missing dimensions.",
+  "programme": "MYP",
+  "introGrade": 8,
+  "masteryGrade": 10,
+  "domain": "Geometry (plane & coordinate)",
+  "topic": "Mensuration",
+  "subtopic": "Surface Area & Volume of 3D Solids",
+  "difficulty": "5/10",
+  "ccss": [],
+  "prerequisites": [
+   "MYP-GEO-005"
+  ],
+  "related": [
+   "MYP-GEO-005"
+  ],
+  "source": "IB MYP eAssessment Specimen Paper Criterion A"
+ },
+ {
+  "id": "MYP-PROB-003",
+  "name": "Calculate conditional probability using P(A|B) = P(A and B)/P(B)",
+  "description": "Determine probability of A given B has occurred, using formula or tree diagram.",
+  "programme": "MYP",
+  "introGrade": 8,
+  "masteryGrade": 9,
+  "domain": "Probability",
+  "topic": "Probability",
+  "subtopic": "Conditional Probability",
+  "difficulty": "5/10",
+  "ccss": [],
+  "prerequisites": [
+   "MYP-PROB-002"
+  ],
+  "related": [
+   "MYP-PROB-002"
+  ],
+  "source": "IB MYP eAssessment Specimen Paper Criterion A"
+ },
+ {
+  "id": "MYP-PROB-004",
+  "name": "Distinguish between independent and mutually exclusive events",
+  "description": "Apply definitions: independent iff P(A and B) = P(A)P(B); mutually exclusive iff P(A and B) = 0.",
+  "programme": "MYP",
+  "introGrade": 8,
+  "masteryGrade": 9,
+  "domain": "Probability",
+  "topic": "Probability",
+  "subtopic": "Independence & Mutual Exclusivity",
+  "difficulty": "4/10",
+  "ccss": [],
+  "prerequisites": [
+   "MYP-PROB-001"
+  ],
+  "related": [
+   "MYP-PROB-001",
+   "MYP-PROB-003"
+  ],
+  "source": "IB MYP eAssessment Specimen Paper Criterion A"
+ },
+ {
+  "id": "MYP-SEQ-001",
+  "name": "Generate terms of and find the nth term of an arithmetic sequence",
+  "description": "Identify common difference, generate terms, and derive T_n = a + (n-1)d.",
+  "programme": "MYP",
+  "introGrade": 8,
+  "masteryGrade": 9,
+  "domain": "Sequences & Series",
+  "topic": "Sequences & Series",
+  "subtopic": "Arithmetic Sequences",
+  "difficulty": "4/10",
+  "ccss": [],
+  "prerequisites": [
+   "MYP-ALG-010"
+  ],
+  "related": [
+   "MYP-SEQ-002"
+  ],
+  "source": "IB MYP eAssessment Specimen Paper Criterion A"
+ },
+ {
+  "id": "MYP-SEQ-002",
+  "name": "Generate terms of and find the nth term of a geometric sequence",
+  "description": "Identify common ratio, generate terms, and derive T_n = a * r^(n-1).",
+  "programme": "MYP",
+  "introGrade": 8,
+  "masteryGrade": 9,
+  "domain": "Sequences & Series",
+  "topic": "Sequences & Series",
+  "subtopic": "Geometric Sequences",
+  "difficulty": "4/10",
+  "ccss": [],
+  "prerequisites": [
+   "MYP-SEQ-001"
+  ],
+  "related": [
+   "MYP-SEQ-001"
+  ],
+  "source": "IB MYP eAssessment Specimen Paper Criterion A"
+ },
+ {
+  "id": "MYP-STAT-003",
+  "name": "Construct and interpret box-and-whisker plots to display distribution",
+  "description": "Draw a 5-number summary box plot and compare distributions of two or more data sets.",
+  "programme": "MYP",
+  "introGrade": 8,
+  "masteryGrade": 9,
+  "domain": "Statistics & Data Handling",
+  "topic": "Statistics",
+  "subtopic": "Box Plots",
+  "difficulty": "4/10",
+  "ccss": [
+   "6.SP.B.4"
+  ],
+  "prerequisites": [
+   "MYP-STAT-002"
+  ],
+  "related": [
+   "MYP-STAT-002"
+  ],
+  "source": "IB MYP eAssessment Specimen Paper Criterion A"
+ },
+ {
+  "id": "MYP-STAT-005",
+  "name": "Construct scatter plots and interpret correlation, line of best fit, and outliers",
+  "description": "Plot bivariate data, identify correlation strength and direction, and approximate line of best fit.",
+  "programme": "MYP",
+  "introGrade": 8,
+  "masteryGrade": 9,
+  "domain": "Statistics & Data Handling",
+  "topic": "Statistics",
+  "subtopic": "Scatter Plots & Correlation",
+  "difficulty": "4/10",
+  "ccss": [
+   "8.SP.A.1",
+   "8.SP.A.2"
+  ],
+  "prerequisites": [
+   "MYP-STAT-001"
+  ],
+  "related": [
+   "MYP-STAT-001",
+   "MYP-STAT-002"
+  ],
+  "source": "IB MYP eAssessment Specimen Paper Criterion A"
+ },
+ {
+  "id": "MYP-ALG-009",
+  "name": "Solve quadratic equations using factorisation, completing the square, or the quadratic formula",
+  "description": "Find real roots of ax^2 + bx + c = 0 by algebraic or graphical methods.",
+  "programme": "MYP",
+  "introGrade": 9,
+  "masteryGrade": 10,
+  "domain": "Algebra & Equations",
+  "topic": "Algebra",
+  "subtopic": "Quadratic Equations",
+  "difficulty": "5/10",
+  "ccss": [],
+  "prerequisites": [
+   "MYP-ALG-008"
+  ],
+  "related": [
+   "MYP-ALG-008",
+   "MYP-FUN-007"
+  ],
+  "source": "IB MYP eAssessment Specimen Paper Criterion A"
+ },
+ {
+  "id": "MYP-ALG-011",
+  "name": "Expand products of two or three binomials",
+  "description": "Apply the distributive law iteratively to expand expressions like (a+b)(c+d) and (a+b)(c+d)(e+f).",
+  "programme": "MYP",
+  "introGrade": 9,
+  "masteryGrade": 10,
+  "domain": "Algebra & Equations",
+  "topic": "Algebra",
+  "subtopic": "Binomial Products",
+  "difficulty": "4/10",
+  "ccss": [],
+  "prerequisites": [
+   "MYP-ALG-008"
+  ],
+  "related": [
+   "MYP-ALG-008"
+  ],
+  "source": "IB MYP eAssessment Specimen Paper Criterion A"
+ },
+ {
+  "id": "MYP-ALG-013",
+  "name": "Solve equations involving algebraic fractions by clearing denominators",
+  "description": "Multiply through by the LCD to eliminate fractions, then solve the resulting polynomial equation.",
+  "programme": "MYP",
+  "introGrade": 9,
+  "masteryGrade": 10,
+  "domain": "Algebra & Equations",
+  "topic": "Algebra",
+  "subtopic": "Algebraic Fractions",
+  "difficulty": "6/10",
+  "ccss": [],
+  "prerequisites": [
+   "MYP-ALG-008"
+  ],
+  "related": [
+   "MYP-ALG-008",
+   "MYP-ALG-009"
+  ],
+  "source": "IB MYP eAssessment Specimen Paper Criterion A"
+ },
+ {
+  "id": "MYP-FUN-005",
+  "name": "Find intersection points of two graphs by solving their equations simultaneously",
+  "description": "Determine (x, y) where two functions are equal, by algebra or by reading both graphs.",
+  "programme": "MYP",
+  "introGrade": 9,
+  "masteryGrade": 10,
+  "domain": "Functions & Relations",
+  "topic": "Functions",
+  "subtopic": "Graph Intersection",
+  "difficulty": "4/10",
+  "ccss": [],
+  "prerequisites": [
+   "MYP-ALG-004",
+   "MYP-FUN-002"
+  ],
+  "related": [
+   "MYP-ALG-004",
+   "MYP-FUN-002"
+  ],
+  "source": "IB MYP eAssessment Specimen Paper Criterion A"
+ },
+ {
+  "id": "MYP-FUN-007",
+  "name": "Find roots, vertex, and axis of symmetry of a quadratic function from its equation",
+  "description": "Determine the key features of y = ax^2 + bx + c by formula or completing the square.",
+  "programme": "MYP",
+  "introGrade": 9,
+  "masteryGrade": 10,
+  "domain": "Functions & Relations",
+  "topic": "Functions",
+  "subtopic": "Quadratic Analysis",
+  "difficulty": "5/10",
+  "ccss": [],
+  "prerequisites": [
+   "MYP-ALG-009",
+   "MYP-FUN-002"
+  ],
+  "related": [
+   "MYP-ALG-009",
+   "MYP-FUN-002"
+  ],
+  "source": "IB MYP eAssessment Specimen Paper Criterion A"
+ },
+ {
+  "id": "MYP-FUN-008",
+  "name": "Apply piecewise and step functions to model real-world situations",
+  "description": "Define and apply functions with different rules on different intervals (e.g. postal rates, tax brackets).",
+  "programme": "MYP",
+  "introGrade": 9,
+  "masteryGrade": 10,
+  "domain": "Functions & Relations",
+  "topic": "Functions",
+  "subtopic": "Piecewise Functions",
+  "difficulty": "5/10",
+  "ccss": [],
+  "prerequisites": [
+   "MYP-FUN-001"
+  ],
+  "related": [
+   "MYP-FUN-001"
+  ],
+  "source": "IB MYP eAssessment Criterion D Exemplar"
+ },
+ {
+  "id": "MYP-GEO-003",
+  "name": "Use sine rule, cosine rule, and area formula in non-right triangles",
+  "description": "Apply a/sinA = b/sinB = c/sinC, c^2 = a^2 + b^2 - 2ab cos C, and Area = 1/2 ab sin C.",
+  "programme": "MYP",
+  "introGrade": 9,
+  "masteryGrade": 10,
+  "domain": "Geometry (plane & coordinate)",
+  "topic": "Trigonometry",
+  "subtopic": "Non-Right Triangle Trigonometry",
+  "difficulty": "6/10",
+  "ccss": [],
+  "prerequisites": [
+   "MYP-TRIG-001"
+  ],
+  "related": [
+   "MYP-TRIG-001"
+  ],
+  "source": "IB MYP eAssessment Specimen Paper Criterion A"
+ },
+ {
+  "id": "MYP-PROB-005",
+  "name": "Apply counting principles: multiplication rule, permutations, and combinations",
+  "description": "Count ordered arrangements (nPr) and unordered selections (nCr); apply to probability contexts.",
+  "programme": "MYP",
+  "introGrade": 9,
+  "masteryGrade": 10,
+  "domain": "Probability",
+  "topic": "Probability & Combinatorics",
+  "subtopic": "Counting Principles",
+  "difficulty": "5/10",
+  "ccss": [],
+  "prerequisites": [
+   "MYP-PROB-001"
+  ],
+  "related": [
+   "MYP-PROB-002"
+  ],
+  "source": "IB MYP eAssessment Specimen Paper Criterion A"
+ },
+ {
+  "id": "MYP-TRIG-001",
+  "name": "Convert between degrees and radians, and apply arc length and sector area formulas",
+  "description": "Use 180 deg = pi rad, s = r theta, and Area = 1/2 r^2 theta.",
+  "programme": "MYP",
+  "introGrade": 9,
+  "masteryGrade": 10,
+  "domain": "Trigonometry",
+  "topic": "Trigonometry",
+  "subtopic": "Radians, Arc Length, and Sector Area",
+  "difficulty": "5/10",
+  "ccss": [],
+  "prerequisites": [
+   "MYP-GEO-002"
+  ],
+  "related": [
+   "MYP-TRIG-002"
+  ],
+  "source": "IB MYP eAssessment Specimen Paper Criterion A"
+ },
+ {
+  "id": "MYP-TRIG-002",
+  "name": "Sketch and apply sine, cosine, and tangent function graphs",
+  "description": "Plot y = sin x, y = cos x, y = tan x (key features: amplitude, period, asymptotes).",
+  "programme": "MYP",
+  "introGrade": 9,
+  "masteryGrade": 10,
+  "domain": "Trigonometry",
+  "topic": "Trigonometry",
+  "subtopic": "Trigonometric Function Graphs",
+  "difficulty": "5/10",
+  "ccss": [],
+  "prerequisites": [
+   "MYP-FUN-003",
+   "MYP-TRIG-001"
+  ],
+  "related": [
+   "MYP-FUN-003",
+   "MYP-TRIG-001"
+  ],
+  "source": "IB MYP eAssessment Specimen Paper Criterion A"
+ },
+ {
+  "id": "MYP-TRIG-003",
+  "name": "Apply the sine rule to find unknown sides or angles in any triangle",
+  "description": "Use a/sinA = 2R to find missing values, including the ambiguous case.",
+  "programme": "MYP",
+  "introGrade": 9,
+  "masteryGrade": 10,
+  "domain": "Trigonometry",
+  "topic": "Trigonometry",
+  "subtopic": "Sine Rule",
+  "difficulty": "5/10",
+  "ccss": [],
+  "prerequisites": [
+   "MYP-GEO-003"
+  ],
+  "related": [
+   "MYP-GEO-003"
+  ],
+  "source": "IB MYP eAssessment Specimen Paper Criterion A"
+ },
+ {
+  "id": "MYP-TRIG-004",
+  "name": "Apply the cosine rule to find unknown sides or angles in any triangle",
+  "description": "Use c^2 = a^2 + b^2 - 2ab cos C (and rearrangement for angle) to find missing values.",
+  "programme": "MYP",
+  "introGrade": 9,
+  "masteryGrade": 10,
+  "domain": "Trigonometry",
+  "topic": "Trigonometry",
+  "subtopic": "Cosine Rule",
+  "difficulty": "5/10",
+  "ccss": [],
+  "prerequisites": [
+   "MYP-GEO-003"
+  ],
+  "related": [
+   "MYP-GEO-003"
+  ],
+  "source": "IB MYP eAssessment Specimen Paper Criterion A"
+ },
+ {
+  "id": "MYP-TRIG-005",
+  "name": "Solve bearings and 3D trigonometry problems",
+  "description": "Apply trig ratios to navigation (compass bearings) and to 3D shapes (angle between lines, planes).",
+  "programme": "MYP",
+  "introGrade": 9,
+  "masteryGrade": 10,
+  "domain": "Trigonometry",
+  "topic": "Trigonometry",
+  "subtopic": "Bearings & 3D Problems",
+  "difficulty": "6/10",
+  "ccss": [],
+  "prerequisites": [
+   "MYP-TRIG-001",
+   "MYP-GEO-006"
+  ],
+  "related": [
+   "MYP-TRIG-001",
+   "MYP-GEO-006"
+  ],
+  "source": "IB MYP eAssessment Criterion D Exemplar"
+ }
+]

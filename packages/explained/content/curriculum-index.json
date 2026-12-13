@@ -1,0 +1,350 @@
+{
+  "sourceCommit": "143274e78b31db40869accc37eda45bc3d632db6",
+  "units": [
+    {
+      "id": "adding-like-fractions",
+      "title": "Adding like fractions",
+      "route": "/lessons/grade-8/fractions/adding-like-fractions/",
+      "sourceConceptIds": [
+        "8-fractions"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "binomial-distribution",
+      "title": "The binomial distribution",
+      "route": "/lessons/grade-12/probability/binomial-distribution/",
+      "sourceConceptIds": [
+        "s12-probability"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "bridge-through-ten",
+      "title": "Bridge through ten",
+      "route": "/lessons/grade-2/arithmetic/bridge-through-ten/",
+      "sourceConceptIds": [
+        "2-facts"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "comparing-fractions",
+      "title": "Comparing fractions",
+      "route": "/lessons/grade-4/fractions/comparing-fractions/",
+      "sourceConceptIds": [
+        "4-fractions"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "comparing-quantities",
+      "title": "More, fewer, or equal?",
+      "route": "/lessons/k/number/comparing-quantities/",
+      "sourceConceptIds": [
+        "k-number",
+        "k-equality"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "compound-interest",
+      "title": "Compound interest",
+      "route": "/lessons/grade-11/finance/compound-interest/",
+      "sourceConceptIds": [
+        "p11-money"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "continuous-linear-relations",
+      "title": "Continuous linear relations",
+      "route": "/lessons/grade-9/algebra/continuous-linear-relations/",
+      "sourceConceptIds": [
+        "9-linear"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "counting-to-ten",
+      "title": "Counting to ten",
+      "route": "/lessons/k/number/counting-to-ten/",
+      "sourceConceptIds": [
+        "k-number"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "derivative-first-principles",
+      "title": "Derivatives from first principles",
+      "route": "/lessons/grade-12/calculus/derivative-first-principles/",
+      "sourceConceptIds": [
+        "cal12-derivatives",
+        "cal12-rate"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "division-equal-groups",
+      "title": "Division into equal groups",
+      "route": "/lessons/grade-3/arithmetic/division-equal-groups/",
+      "sourceConceptIds": [
+        "3-multiply"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "equivalent-fractions",
+      "title": "Equivalent fractions",
+      "route": "/lessons/grade-5/fractions/equivalent-fractions/",
+      "sourceConceptIds": [
+        "5-fractions"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "factor-pairs",
+      "title": "Factor pairs",
+      "route": "/lessons/grade-6/number/factor-pairs/",
+      "sourceConceptIds": [
+        "6-factors"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "fundamental-theorem",
+      "title": "From accumulation to an integral",
+      "route": "/lessons/grade-12/calculus/fundamental-theorem/",
+      "sourceConceptIds": [
+        "cal12-integration",
+        "cal12-ftc"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "geometric-sequences",
+      "title": "Geometric sequences",
+      "route": "/lessons/grade-12/sequences/geometric-sequences/",
+      "sourceConceptIds": [
+        "p12-sequences"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "independent-events",
+      "title": "Two independent events",
+      "route": "/lessons/grade-8/probability/independent-events/",
+      "sourceConceptIds": [
+        "8-chance"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "integer-addition",
+      "title": "Adding signed numbers",
+      "route": "/lessons/grade-7/number/integer-addition/",
+      "sourceConceptIds": [
+        "7-integers"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "integer-subtraction",
+      "title": "Subtracting signed numbers",
+      "route": "/lessons/grade-7/number/integer-subtraction/",
+      "sourceConceptIds": [
+        "7-integers"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "limits-of-secants",
+      "title": "A limit without dividing by zero",
+      "route": "/lessons/grade-12/calculus/limits-of-secants/",
+      "sourceConceptIds": [
+        "cal12-limits"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "making-ten",
+      "title": "Making ten",
+      "route": "/lessons/grade-1/number/making-ten/",
+      "sourceConceptIds": [
+        "1-ten"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "mean-and-median",
+      "title": "Mean and median",
+      "route": "/lessons/grade-8/statistics/mean-and-median/",
+      "sourceConceptIds": [
+        "8-average"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "multiplication-arrays",
+      "title": "Multiplication as an array",
+      "route": "/lessons/grade-3/arithmetic/multiplication-arrays/",
+      "sourceConceptIds": [
+        "3-multiply"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "outliers",
+      "title": "What an outlier changes",
+      "route": "/lessons/grade-10/statistics/outliers/",
+      "sourceConceptIds": [
+        "w10-average"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "place-value",
+      "title": "Place value",
+      "route": "/lessons/grade-3/number/place-value/",
+      "sourceConceptIds": [
+        "3-number"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "proportions",
+      "title": "Solving proportions",
+      "route": "/lessons/grade-8/ratios/proportions/",
+      "sourceConceptIds": [
+        "8-ratio"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "pythagorean-theorem",
+      "title": "The Pythagorean theorem",
+      "route": "/lessons/grade-8/geometry/pythagorean-theorem/",
+      "sourceConceptIds": [
+        "8-pythagoras"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "quadratic-transformations",
+      "title": "Quadratic transformations",
+      "route": "/lessons/grade-11/functions/quadratic-transformations/",
+      "sourceConceptIds": [
+        "p11-quadratic"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "quadratic-zeros",
+      "title": "Where a parabola meets zero",
+      "route": "/lessons/grade-11/functions/quadratic-zeros/",
+      "sourceConceptIds": [
+        "p11-quadratic"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "ratios",
+      "title": "Ratios",
+      "route": "/lessons/grade-6/ratios/ratios/",
+      "sourceConceptIds": [
+        "6-ratio"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "rectangle-area",
+      "title": "Area of a rectangle",
+      "route": "/lessons/grade-5/geometry/rectangle-area/",
+      "sourceConceptIds": [
+        "5-area"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "riemann-sums",
+      "title": "Riemann sums",
+      "route": "/lessons/grade-12/calculus/riemann-sums/",
+      "sourceConceptIds": [
+        "cal12-approximation"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "single-event-probability",
+      "title": "Probability of one event",
+      "route": "/lessons/grade-6/probability/single-event-probability/",
+      "sourceConceptIds": [
+        "6-chance"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "slope-of-a-line",
+      "title": "Slope of a line",
+      "route": "/lessons/grade-10/algebra/slope-of-a-line/",
+      "sourceConceptIds": [
+        "fmp10-linear"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "trigonometric-ratios",
+      "title": "Right-triangle trigonometry",
+      "route": "/lessons/grade-10/trigonometry/trigonometric-ratios/",
+      "sourceConceptIds": [
+        "fmp10-trig"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "two-step-equations",
+      "title": "Two-step equations",
+      "route": "/lessons/grade-7/algebra/two-step-equations/",
+      "sourceConceptIds": [
+        "7-equations"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "unit-circle",
+      "title": "The unit circle",
+      "route": "/lessons/grade-12/trigonometry/unit-circle/",
+      "sourceConceptIds": [
+        "p12-trig"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "unit-fractions",
+      "title": "Unit fractions",
+      "route": "/lessons/grade-3/fractions/unit-fractions/",
+      "sourceConceptIds": [
+        "3-fractions"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "unit-rates",
+      "title": "Unit rates",
+      "route": "/lessons/grade-8/ratios/unit-rates/",
+      "sourceConceptIds": [
+        "8-ratio"
+      ],
+      "status": "published"
+    },
+    {
+      "id": "y-intercepts",
+      "title": "The starting value of a line",
+      "route": "/lessons/grade-10/algebra/y-intercepts/",
+      "sourceConceptIds": [
+        "fmp10-linear"
+      ],
+      "status": "published"
+    }
+  ]
+}

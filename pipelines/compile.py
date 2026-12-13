@@ -28,6 +28,34 @@ def compile_records(records):
     return [index[key] for key in GRADES]
 
 
+def compile_atlas():
+    target = ROOT / "apps/web/public/atlas"
+    target.mkdir(exist_ok=True, parents=True)
+    math_ids = set()
+    seen = set()
+    for subject in ("math", "science", "ela", "socials"):
+        pack = json.loads((ROOT / f"data/atlas/{subject}.json").read_text())
+        ids = {n["id"] for n in pack["nodes"]}
+        if pack["subject"] != subject or len(ids) != len(pack["nodes"]) or ids & seen:
+            raise ValueError(f"Invalid identifiers in {subject}")
+        if subject == "math":
+            math_ids = ids
+        seen.update(ids)
+        for node in pack["nodes"]:
+            if not node["sources"] or not all(s.startswith("https://curriculum.gov.bc.ca/") for s in node["sources"]):
+                raise ValueError(node["id"])
+            if not node["assessment"] or not node["grades"]:
+                raise ValueError(node["id"])
+        for edge in pack["edges"]:
+            if edge["from"] not in ids or edge["to"] not in ids:
+                raise ValueError(edge)
+        (target / f"{subject}.json").write_text(json.dumps(pack, separators=(",", ":")))
+    catalog = json.loads((ROOT / "packages/explained/content/curriculum-index.json").read_text())
+    if any(key not in math_ids for unit in catalog["units"] for key in unit["sourceConceptIds"]):
+        raise ValueError("Lesson catalogue and Atlas disagree")
+
+
 if __name__ == "__main__":
     rows = compile_records(json.loads((ROOT / "data/fractions.json").read_text()))
     (ROOT / "apps/web/generated.json").write_text(json.dumps(rows, indent=2) + "\n")
+    compile_atlas()
